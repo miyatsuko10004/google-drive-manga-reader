@@ -1,0 +1,22 @@
+{
+  "feature_name": "web-reader",
+  "created_at": "2026-12-13T00:39:55+09:00",
+  "updated_at": "2026-12-13T00:47:45+09:00",
+  "language": "ja",
+  "phase": "tasks-generated",
+  "approvals": {
+    "requirements": {
+      "generated": true,
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": true
+    }
+  },
+  "ready_for_implementation": true
+}
