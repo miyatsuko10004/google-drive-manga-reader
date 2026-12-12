@@ -26,6 +26,12 @@
 
 ---
 
+## Web版
+
+iPhone / iPadのSafariで、Google Driveまたは端末のZIP／CBZを開けます。[Web版の起動・設定手順](web/README.md)を参照してください。
+
+---
+
 ## 主な機能 (Features)
 
 ### Google Drive 連携 & ブラウジング
